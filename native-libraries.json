@@ -95,20 +95,20 @@
       }
     },
     "linux-x64": {
-      "archive": "librwkv_mobile-917dd2e-linux-x86_64.zip",
-      "sha256": "3d21551799e9e73b197f62841fb9189eb8972a475c7fb44245a4ab8ef3b8d124",
+      "archive": "librwkv_mobile-6b7ee1c-linux-x86_64.zip",
+      "sha256": "ff06e3eca163a38b439f6a047d6f5fd397bcb8ee7876528373d3b1f327c85a96",
       "files": {
         "librwkv_mobile-linux-x86_64.so": {
-          "size": 104868872,
-          "sha256": "4cd5faa482ee71389c93728a3a47e66680511e7bd220109daee647c13dcb503e",
+          "size": 88458600,
+          "sha256": "ca0dc4b129b4d0ae94ad8cb1c2bf21e81a4528708ad08def2e60ee13fd359d5a",
           "path": "linux/librwkv_mobile-linux-x86_64.so"
         }
       },
       "source": {
         "repository": "RWKV-APP/rwkv-mobile",
-        "commit": "917dd2ea774a8740cc6331e9ca9a5ac16369eea7",
+        "commit": "6b7ee1c814d93040bba592823d275dffcfd19512",
         "tag": "4.9.4-native.1",
-        "workflowRun": "https://github.com/RWKV-APP/rwkv-mobile/actions/runs/50208312076"
+        "workflowRun": "https://github.com/RWKV-APP/rwkv-mobile/actions/runs/50211803862"
       }
     },
     "linux-arm64": {
