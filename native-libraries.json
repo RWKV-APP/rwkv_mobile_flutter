@@ -1,168 +1,168 @@
 {
   "schemaVersion": 1,
   "repository": "RWKV-APP/rwkv-mobile",
-  "tag": "4.9.0-native.1",
-  "commit": "ae3ca4b97ad8d33710f6e9e4f338458b8f84ff10",
+  "tag": "4.9.4-native.1",
+  "commit": "6a71bd350cb8705f994ca5d0275722422ef1ced6",
   "palmCommit": "a03fcf7a46ab334ada5b8b32bad83e03a1306cb2",
   "mlxCommit": "bac606b67b6928206f013a38e1f87962455b2052",
   "platforms": {
     "android": {
-      "archive": "librwkv_mobile-ae3ca4b-aarch64-android-ndk-r28c.zip",
-      "sha256": "00ff5c007728b596d021c239fc2c02b15c52aa248f0c9e0be0638dc0fc7c5fa3",
+      "archive": "librwkv_mobile-6a71bd3-aarch64-android-ndk-r28c.zip",
+      "sha256": "0dd4f85191c47f9d9ebe05cd6dd47210d87155ed08a6c8e4d46ab3cebbc4a7b2",
       "files": {
+        "librwkv_mtk_np9.so": {
+          "size": 1130816,
+          "sha256": "ce5bf6f133be0f4b44ac4c612a1ea30f0e7a1f07376edfd50dc5982018b859ec",
+          "path": "android/src/main/jniLibs/arm64-v8a/librwkv_mtk_np9.so"
+        },
         "librwkv_mobile.so": {
-          "path": "android/src/main/jniLibs/arm64-v8a/librwkv_mobile.so",
-          "size": 35540808,
-          "sha256": "b38c449a259470440cd59bfd1f254eed0962793a8193c49619b75eab93cb6b77"
+          "size": 35564360,
+          "sha256": "27cffa7a699d0ac46fc106ca7349366b246c512614e154f1ac8ed8ad83073260",
+          "path": "android/src/main/jniLibs/arm64-v8a/librwkv_mobile.so"
         },
         "librwkv_mtk_np7.so": {
-          "path": "android/src/main/jniLibs/arm64-v8a/librwkv_mtk_np7.so",
           "size": 1078656,
-          "sha256": "59356c7d42468aea4c19254830471767cbe16100d2d8a2708a3d7a681d60738c"
-        },
-        "librwkv_mtk_np9.so": {
-          "path": "android/src/main/jniLibs/arm64-v8a/librwkv_mtk_np9.so",
-          "size": 1130816,
-          "sha256": "ce5bf6f133be0f4b44ac4c612a1ea30f0e7a1f07376edfd50dc5982018b859ec"
+          "sha256": "59356c7d42468aea4c19254830471767cbe16100d2d8a2708a3d7a681d60738c",
+          "path": "android/src/main/jniLibs/arm64-v8a/librwkv_mtk_np7.so"
         }
       },
       "source": {
         "repository": "RWKV-APP/rwkv-mobile",
-        "tag": "4.9.0-native.1",
-        "commit": "ae3ca4b97ad8d33710f6e9e4f338458b8f84ff10",
-        "workflowRun": "https://github.com/RWKV-APP/rwkv-mobile/actions/runs/40281380818"
+        "commit": "6a71bd350cb8705f994ca5d0275722422ef1ced6",
+        "tag": "4.9.4-native.1",
+        "workflowRun": "https://github.com/RWKV-APP/rwkv-mobile/actions/runs/50199556779"
       }
     },
     "ios": {
-      "archive": "librwkv_mobile-4a45987-ios-static.zip",
-      "sha256": "22831e23c249f0a3e80913cfe9c5250832c45159cca44ba142eede53292593bd",
+      "archive": "ios-arm64-local.zip",
+      "sha256": "22f8045ea4f3e96dc72210f0b37d1d63b99820d5b267956481cb43f23edcf476",
       "files": {
+        "default.metallib": {
+          "size": 2915740,
+          "sha256": "1267fd1745ba64beee766581e3a0e0a9ef9dc78c3dfdc845df4b9ec6e6cbc5bb",
+          "path": "ios/mlx-swift_Cmlx.bundle/default.metallib"
+        },
         "libMLXModelFFI.a": {
-          "path": "ios/libMLXModelFFI.a",
-          "size": 37593864,
-          "sha256": "57bc1214862292bc89a3fadb5f968f35f354ea1c7f6a807c9837844f90892f26"
+          "size": 34932888,
+          "sha256": "c890ca52088caa9ccc271ba63269427b14161e2ae10fce378954deeb810ca5c1",
+          "path": "ios/libMLXModelFFI.a"
         },
         "libncnn.a": {
-          "path": "ios/libncnn.a",
-          "size": 4772776,
-          "sha256": "11da12f2b04c7c6ad0be8337ccc58c6596794eef5a572157a89773144375946c"
+          "size": 4879048,
+          "sha256": "03f71d2cde942c53fc51525b17e72a50303881af719cd258ddfd7f1408090e4f",
+          "path": "ios/libncnn.a"
         },
         "librwkv_mobile.a": {
-          "path": "ios/librwkv_mobile.a",
-          "size": 65722200,
-          "sha256": "f1f00f7445619a6decd138e0dba230a61109a52062e929f13f9b5d7b3e1c1359"
-        },
-        "default.metallib": {
-          "path": "ios/mlx-swift_Cmlx.bundle/default.metallib",
-          "size": 2900572,
-          "sha256": "4caf9f5d548af28fbf3b9413c3343a13ee56222ee64518ce409414cbdb228120"
+          "size": 79974736,
+          "sha256": "6c7c2a49be4173837eeac3cad096883d843ae3ba2117735dec49604454bdb46e",
+          "path": "ios/librwkv_mobile.a"
         }
       },
       "source": {
         "repository": "RWKV-APP/rwkv-mobile",
-        "tag": "4.8.6-native.1",
-        "commit": "4a459879525edf7948e0624b69448983f432d725",
-        "workflowRun": "https://github.com/RWKV-APP/rwkv-mobile/actions/runs/39296519853"
-      },
-      "mlxCommit": "2b40a7df9f189ceccf08086e0d0a068a97a83fa9"
+        "tag": "4.9.4-native.1",
+        "commit": "260d472bb4819a89e8ae17cc630cbadea533bf0c",
+        "baseCommit": "ab7a79ec1f17c89cda8eb2f66e907d2e72014973",
+        "snapshotSha256": "a10e65d3dca7538137ba41a0e3d4ee9432d87cd182eaff2052a334323471d569"
+      }
     },
     "macos": {
-      "archive": "librwkv_mobile-38f03f7-macos-aarch64.zip",
-      "sha256": "12de1536cb3c1a18ad0bd23d325464f7d4be87e2b5d7d82f2a95b7a7429e7121",
+      "archive": "macos-arm64-local.zip",
+      "sha256": "a59e5a5a0ddd4855adf3c65c8a1a31a4f07ad78862ec001ad7a85f8e23b5531e",
       "files": {
         "librwkv_mobile.dylib": {
-          "path": "macos/librwkv_mobile.dylib",
-          "size": 42389832,
-          "sha256": "3ab075f3d40cbc7ec26f786a2c3e00aa288225504852a84239772a5bc5e8b0f7"
+          "size": 43531152,
+          "sha256": "67852a8d2e74563a5e74d98e36c082fff9a8f4a2b8e3cbcce925baf3be7c35a3",
+          "path": "macos/librwkv_mobile.dylib"
         },
         "mlx-swift_Cmlx.bundle/Contents/Info.plist": {
-          "path": "macos/mlx-swift_Cmlx.bundle/Contents/Info.plist",
-          "size": 1119,
-          "sha256": "7f317127d20a8d332a516e2f91230b83acff3b5c8fe36dbc3dfbafb048417361"
+          "size": 1122,
+          "sha256": "0e18c70d59967dcffa512f61d55a53cf008f52faa2f36e8fc03dc65a347cccb9",
+          "path": "macos/mlx-swift_Cmlx.bundle/Contents/Info.plist"
         },
         "mlx-swift_Cmlx.bundle/Contents/Resources/default.metallib": {
-          "path": "macos/mlx-swift_Cmlx.bundle/Contents/Resources/default.metallib",
-          "size": 2902796,
-          "sha256": "7fec3dfb951564f9862bbabfaaec485cf71ab08ee75c395d4200746236ee5c8e"
+          "size": 2918284,
+          "sha256": "908a2bd64fd8184b97c481af9772d4f16594e713aa2b65d62dadf43ad773731e",
+          "path": "macos/mlx-swift_Cmlx.bundle/Contents/Resources/default.metallib"
         }
       },
       "source": {
         "repository": "RWKV-APP/rwkv-mobile",
-        "tag": "4.8.6-native.2",
-        "commit": "38f03f77fc9706825bcebbaf33c44558ca267168",
-        "workflowRun": "https://github.com/RWKV-APP/rwkv-mobile/actions/runs/40162440119"
-      },
-      "mlxCommit": "bac606b67b6928206f013a38e1f87962455b2052"
+        "tag": "4.9.4-native.1",
+        "commit": "260d472bb4819a89e8ae17cc630cbadea533bf0c",
+        "baseCommit": "ab7a79ec1f17c89cda8eb2f66e907d2e72014973",
+        "snapshotSha256": "a10e65d3dca7538137ba41a0e3d4ee9432d87cd182eaff2052a334323471d569"
+      }
     },
     "linux-x64": {
-      "archive": "librwkv_mobile-4a45987-linux-x86_64.zip",
-      "sha256": "6c62417cf3433f4a4bf938a959380027fd7cdb9d27e561c03dacb662a2bf67b9",
+      "archive": "librwkv_mobile-917dd2e-linux-x86_64.zip",
+      "sha256": "3d21551799e9e73b197f62841fb9189eb8972a475c7fb44245a4ab8ef3b8d124",
       "files": {
         "librwkv_mobile-linux-x86_64.so": {
-          "path": "linux/librwkv_mobile-linux-x86_64.so",
-          "size": 88429896,
-          "sha256": "58b3ea57602392756ff1572cdb23c8b8c89103db624eddec0329bc31ffdde8ba"
+          "size": 104868872,
+          "sha256": "4cd5faa482ee71389c93728a3a47e66680511e7bd220109daee647c13dcb503e",
+          "path": "linux/librwkv_mobile-linux-x86_64.so"
         }
       },
       "source": {
         "repository": "RWKV-APP/rwkv-mobile",
-        "tag": "4.8.6-native.1",
-        "commit": "4a459879525edf7948e0624b69448983f432d725",
-        "workflowRun": "https://github.com/RWKV-APP/rwkv-mobile/actions/runs/39296519853"
+        "commit": "917dd2ea774a8740cc6331e9ca9a5ac16369eea7",
+        "tag": "4.9.4-native.1",
+        "workflowRun": "https://github.com/RWKV-APP/rwkv-mobile/actions/runs/50208312076"
       }
     },
     "linux-arm64": {
-      "archive": "librwkv_mobile-4a45987-linux-aarch64.zip",
-      "sha256": "dfe118280347f741aa125d2c57dc228ecb3369d96039351fc568f7fd907ffab6",
+      "archive": "librwkv_mobile-6a71bd3-linux-aarch64.zip",
+      "sha256": "01f0c1d18f49672eef3be95e6bcdaf9dc902fd4fbda725e07622fda868d05540",
       "files": {
         "librwkv_mobile-linux-aarch64.so": {
-          "path": "linux/librwkv_mobile-linux-aarch64.so",
-          "size": 30628744,
-          "sha256": "8fa062e33be2b37f14d367928c74e8a2b49310ac7520ef1ce21c318e9f13dc65"
+          "size": 30669688,
+          "sha256": "fb9c406c56aa2c4f4a07206aad660b7d786ae9b5b3e613bc67e2cc7ce07fda16",
+          "path": "linux/librwkv_mobile-linux-aarch64.so"
         }
       },
       "source": {
         "repository": "RWKV-APP/rwkv-mobile",
-        "tag": "4.8.6-native.1",
-        "commit": "4a459879525edf7948e0624b69448983f432d725",
-        "workflowRun": "https://github.com/RWKV-APP/rwkv-mobile/actions/runs/39296519853"
+        "commit": "6a71bd350cb8705f994ca5d0275722422ef1ced6",
+        "tag": "4.9.4-native.1",
+        "workflowRun": "https://github.com/RWKV-APP/rwkv-mobile/actions/runs/50199556779"
       }
     },
     "windows-x64": {
-      "archive": "librwkv_mobile-7683ac9-windows-x64.zip",
-      "sha256": "6581bb1272cbe23d9c82ff9b050296f2a624252d4c772890e55326bdbe6d610b",
+      "archive": "librwkv_mobile-6a71bd3-windows-x64.zip",
+      "sha256": "469a7282d46831f348715bd56d6214620c1c7cd841c1b6807c3702e6e75fb4cb",
       "files": {
         "Release/rwkv_mobile.dll": {
-          "path": "windows/rwkv_mobile.dll",
-          "size": 177143808,
-          "sha256": "e5392dbcb60212aaa27cc80aefef978c5bd87909a4abc6595036d330b857b96c"
+          "size": 177673216,
+          "sha256": "9a2cabf05f61e4bdab0bf24df45b111e0c329654ee6bc497506db9b0cbd30622",
+          "path": "windows/rwkv_mobile.dll"
         },
         "Release/libomp.dll": {
-          "path": "windows/libomp.dll",
           "size": 856064,
-          "sha256": "1e4222f195d84e7355109d778e751dfe3c085e42c947f7fe3d7853181329dd40"
+          "sha256": "1e4222f195d84e7355109d778e751dfe3c085e42c947f7fe3d7853181329dd40",
+          "path": "windows/libomp.dll"
         },
         "Release/cudart64_13.dll": {
-          "path": "windows/cudart64_13.dll",
           "size": 551024,
-          "sha256": "d26fd1c2629594759af569a5252f94e4568d4ebeca67dc323834deb141aa278a"
+          "sha256": "d26fd1c2629594759af569a5252f94e4568d4ebeca67dc323834deb141aa278a",
+          "path": "windows/cudart64_13.dll"
         },
         "Release/cublas64_13.dll": {
-          "path": "windows/cublas64_13.dll",
           "size": 54873200,
-          "sha256": "60bbba8868290311e9c1657b2193ddec667744eb555ff843f87acb7c039f9efa"
+          "sha256": "60bbba8868290311e9c1657b2193ddec667744eb555ff843f87acb7c039f9efa",
+          "path": "windows/cublas64_13.dll"
         },
         "Release/cublasLt64_13.dll": {
-          "path": "windows/cublasLt64_13.dll",
           "size": 493474416,
-          "sha256": "cad63434448e7141629e240ea093ad596a7ef6a0f67b468ba9bc1df6e1eeee33"
+          "sha256": "cad63434448e7141629e240ea093ad596a7ef6a0f67b468ba9bc1df6e1eeee33",
+          "path": "windows/cublasLt64_13.dll"
         }
       },
       "source": {
         "repository": "RWKV-APP/rwkv-mobile",
-        "tag": "4.8.6-native.2",
-        "commit": "7683ac9bf34b06b59521ffcf8059f4776f91577f",
-        "build": "Clean full-feature CMake RelWithDebInfo; CUDA 13.4.3, static GGML and Vulkan",
+        "commit": "6a71bd350cb8705f994ca5d0275722422ef1ced6",
+        "tag": "4.9.4-native.1",
+        "build": "RelWithDebInfo, Clang 22.1.8, CUDA 13.4.3, Vulkan, static GGML. MNN uses the MSVC-compatible dynamic CRT for Clang.",
         "cudaArchitectures": [
           "sm_75",
           "compute_75",
@@ -171,25 +171,25 @@
       }
     },
     "windows-arm64": {
-      "archive": "librwkv_mobile-4a45987-windows-arm64.zip",
-      "sha256": "97ede68b789db90b0f4477770131a052f28f76e62a60dd228cd02c72b9ecf581",
+      "archive": "librwkv_mobile-6a71bd3-windows-arm64.zip",
+      "sha256": "6b633bc8b2dfd756e694403cee14a8cf64d839b827ce69305765c11a88533ce0",
       "files": {
         "Release/libomp.dll": {
-          "path": "windows/arm64/libomp.dll",
           "size": 786432,
-          "sha256": "190b39fe8c05d985b1dce3fd01f35ce1327954562c4e128b1d107e5033f83d61"
+          "sha256": "190b39fe8c05d985b1dce3fd01f35ce1327954562c4e128b1d107e5033f83d61",
+          "path": "windows/arm64/libomp.dll"
         },
         "Release/rwkv_mobile-arm64.dll": {
-          "path": "windows/rwkv_mobile-arm64.dll",
-          "size": 15955456,
-          "sha256": "1a943e920e88faa536c65fe1b2dee2a67d994fc5ffc46c6d6167e59ac71861cb"
+          "size": 15967232,
+          "sha256": "ea9a62f8ca47cbae3fa9e173ba7f0221cd0954bd8a972caba8af9cb9ca4b1bde",
+          "path": "windows/rwkv_mobile-arm64.dll"
         }
       },
       "source": {
         "repository": "RWKV-APP/rwkv-mobile",
-        "tag": "4.8.6-native.1",
-        "commit": "4a459879525edf7948e0624b69448983f432d725",
-        "workflowRun": "https://github.com/RWKV-APP/rwkv-mobile/actions/runs/39296519853"
+        "commit": "6a71bd350cb8705f994ca5d0275722422ef1ced6",
+        "tag": "4.9.4-native.1",
+        "workflowRun": "https://github.com/RWKV-APP/rwkv-mobile/actions/runs/50199556779"
       }
     }
   }
